@@ -1,0 +1,30 @@
+2026-08-03 17:04:43,157 | ERROR | app.main | Default admin creation failed : Could not determine join condition between parent/child tables on relationship User.customer - there are multiple foreign key paths linking the tables.  Specify the 'foreign_keys' argument, providing a list of those columns which should be counted as containing a foreign key reference to the parent table.
+2026-08-03 17:07:08,876 | INFO | app.main | Default admin created successfully.
+2026-08-03 17:18:18,519 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:19:06,295 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:19:24,370 | INFO | app.services.auth_service | Loan officer created successfully.
+2026-08-03 17:19:59,502 | INFO | app.services.auth_service | Loan officer created successfully.
+2026-08-03 17:20:25,017 | INFO | app.services.customer_service | Customer created successfully.
+2026-08-03 17:21:02,304 | INFO | app.services.customer_service | Customer created successfully.
+2026-08-03 17:21:37,586 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:22:07,662 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:22:31,309 | INFO | app.services.loan_service | Loan application submitted successfully.
+2026-08-03 17:23:16,671 | INFO | app.services.loan_service | Loan application submitted successfully.
+2026-08-03 17:24:02,630 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:24:46,669 | INFO | app.services.loan_service | Loans fetched successfully.
+2026-08-03 17:25:14,672 | INFO | app.services.loan_service | Loan fetched successfully.
+2026-08-03 17:26:22,821 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:26:27,008 | INFO | app.services.emi_service | EMI schedule generated successfully.
+2026-08-03 17:26:27,009 | INFO | app.services.loan_service | Loan updated successfully.
+2026-08-03 17:27:10,096 | INFO | app.services.loan_service | Loan updated successfully.
+2026-08-03 17:27:53,683 | INFO | app.services.emi_service | Loan EMIs fetched successfully.
+2026-08-03 17:29:35,574 | INFO | app.services.emi_service | EMIs fetched successfully.
+2026-08-03 17:30:57,962 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:31:07,213 | INFO | app.services.emi_service | EMI paid successfully.
+2026-08-03 17:31:56,577 | INFO | app.services.auth_service | Login successful.
+2026-08-03 17:32:01,965 | INFO | app.services.report_service | Loan report fetched successfully.
+2026-08-03 17:32:35,008 | INFO | app.services.emi_service | Loan EMIs fetched successfully.
+2026-08-03 17:33:42,502 | INFO | app.services.emi_service | Loan EMIs fetched successfully.
+2026-08-03 17:41:00,632 | INFO | app.services.report_service | EMI report fetched successfully.
+2026-08-03 17:41:42,272 | INFO | app.services.report_service | Overdue EMI report fetched successfully.
+2026-08-03 17:42:06,765 | INFO | app.services.report_service | Dashboard report fetched successfully.
